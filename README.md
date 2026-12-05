@@ -1,4 +1,6 @@
-<h1 align="center">Olá! Eu sou o Flávio Chacon 👋</h1>
+<p align="center">
+  <img src="assets/banner.png" alt="Flávio Chacon — Full Stack, Inteligência Artificial e Cibersegurança" width="100%"/>
+</p>
 
 <p align="center">
   <b>Desenvolvedor Full Stack | Inteligência Artificial | Cibersegurança</b><br>
@@ -36,6 +38,7 @@ Atuo no desenvolvimento de plataformas completas — do banco de dados à interf
   <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
 </p>
 
 ---
@@ -48,7 +51,19 @@ Atualmente aprofundando conhecimentos em:
 - Segurança em aplicações com IA (*Vibe Coding Security*)
 - Desenvolvimento de agentes de segurança automatizados
 
+**📂 Portfólio de segurança:**
+- 🛡️ **[Desafio: Força Bruta com Medusa e Kali Linux](https://github.com/fjschacon/desafio-bruteforce-medusa-kali)** — simulação controlada de ataques de força bruta em FTP, formulário web (DVWA) e SMB, com enumeração, *password spraying*, evidências e contramedidas defensivas.
+
 **Certificação em andamento:** Santander Cibersegurança do Zero à Prática — DIO
+
+---
+
+### 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=fjschacon&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fjschacon&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
