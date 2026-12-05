@@ -21,7 +21,7 @@ Atuo no desenvolvimento de plataformas completas — do banco de dados à interf
 
 | Projeto | Descrição | Stack |
 |--------|-----------|-------|
-| 🔐 **[CIP-CMED](https://github.com/fjschacon/CIP-Cmed)** | Sistema de controle patrimonial e inventário do Hospital da PMESP com controle de acesso por níveis | JavaScript, Supabase |
+| 🔐 **[CIP-CMED](https://github.com/fjschacon/CIP_CMED)** | Sistema web de controle patrimonial do Centro Médico da PMESP — ~11 mil bens, inventário, termos, movimentação e backups. Em uso diário. [Ver portfólio técnico →](https://github.com/fjschacon/CIP_CMED) | React, Supabase |
 | 🤖 **[MestrIA Concursos](https://github.com/fjschacon/MestrIA-Concursos)** | Plataforma de estudos para concursos com IA generativa | JavaScript, Gemini API |
 | 🔒 **FjscSecurity** | Sistema de auditoria e pentest automatizado com agentes de IA | Python, Gemini API |
 | 📚 **Foco no CFO** | Plataforma de preparação para o CFO (Curso de Formação de Oficiais da PMESP) | Java, JavaScript, Python |
