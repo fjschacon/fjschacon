@@ -53,6 +53,7 @@ Atualmente aprofundando conhecimentos em:
 
 **📂 Portfólio de segurança:**
 - 🛡️ **[Desafio: Força Bruta com Medusa e Kali Linux](https://github.com/fjschacon/desafio-bruteforce-medusa-kali)** — simulação controlada de ataques de força bruta em FTP, formulário web (DVWA) e SMB, com enumeração, *password spraying*, evidências e contramedidas defensivas.
+- 🐍 **[Desafio: Malware em Python — Ransomware e Keylogger](https://github.com/fjschacon/desafio-malware-python-ransomware-keylogger-)** — simulação em laboratório controlado de ransomware (criptografia Fernet) e keylogger com exfiltração por e-mail, com foco na análise defensiva (Blue Team), mapeamento MITRE ATT&CK e contramedidas.
 
 **Certificação em andamento:** Santander Cibersegurança do Zero à Prática — DIO
 
