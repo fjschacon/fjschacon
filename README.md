@@ -54,8 +54,9 @@ Atualmente aprofundando conhecimentos em:
 **📂 Portfólio de segurança:**
 - 🛡️ **[Desafio: Força Bruta com Medusa e Kali Linux](https://github.com/fjschacon/desafio-bruteforce-medusa-kali)** — simulação controlada de ataques de força bruta em FTP, formulário web (DVWA) e SMB, com enumeração, *password spraying*, evidências e contramedidas defensivas.
 - 🐍 **[Desafio: Malware em Python — Ransomware e Keylogger](https://github.com/fjschacon/desafio-malware-python-ransomware-keylogger-)** — simulação em laboratório controlado de ransomware (criptografia Fernet) e keylogger com exfiltração por e-mail, com foco na análise defensiva (Blue Team), mapeamento MITRE ATT&CK e contramedidas.
+- 🤖 **[Projeto final: FJSC Security — Agente de IA para Cibersegurança](https://github.com/fjschacon/Fjsc_Agent_DIO_CyberS)** — especialização do DIO Agent em mentor de AppSec: analisa vulnerabilidades perguntando o contexto antes, cita CWE e MITRE ATT&CK, tem modos Red, Blue e Purple Team, triagem de código suspeito (só leitura) e inteligência de ameaças local (CISA KEV, NVD, MITRE).
 
-**Certificação em andamento:** Santander Cibersegurança do Zero à Prática — DIO
+**🎓 Certificação concluída:** Santander – Cibersegurança do Zero à Prática — DIO (dez/2026 · 37 h · código `X17FU9GD`)
 
 ---
 
